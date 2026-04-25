@@ -1,4 +1,4 @@
-version: 1
+npm run devversion: 1
 backend:
   phases:
     build:
